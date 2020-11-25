@@ -1,0 +1,1 @@
+`openfisca-france-local` traite de prestations sociales du département de l'Eure-et-Loir.
