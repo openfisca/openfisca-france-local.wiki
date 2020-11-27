@@ -30,8 +30,7 @@ Les documents de références employés et pour lesquels nous ne disposons pas d
 
 * Applicable au 1er janvier 2020, le règlement départemental d'aide sociale PA/PH : [RDAS validé, décembre 2019.pdf](files/departements/eure-et-loir/RDAS_valide__decembre_2019.pdf "télécharger le PDF de RDAS validé, décembre 2019 (19 MB)")
 
-  ✣ [PA] Aide sociale à domicile pour l'aide-ménagère
-    > aussi nommée : aide sociale à domicile en faveur des personnes âgées
+  ✣ [PA] Aide sociale à domicile pour l'aide-ménagère ; aussi nommée : aide sociale à domicile en faveur des personnes âgées
 
   ✣ [PA] Aide sociale à l'hébergement (ASH) en établissement
 
@@ -45,18 +44,15 @@ Les documents de références employés et pour lesquels nous ne disposons pas d
 
   ✣ Transport des élèves et étudiants en situation de handicap
 
-  ✣ [PH/PA] Carte mobilité inclusion "invalidité" (CMI invalidité)
-    > fiche de présentation CMI invalidité également à disposition
+  ✣ [PH/PA] Carte mobilité inclusion "invalidité" (CMI invalidité) ; fiche de présentation CMI invalidité également à disposition
 
-  ✣ [PH/PA] Carte mobilité inclusion "stationnement" (CMI stationnement)
-    > fiche de présentation CMI stationnement également à disposition
+  ✣ [PH/PA] Carte mobilité inclusion "stationnement" (CMI stationnement) ; fiche de présentation CMI stationnement également à disposition
 
   ✣ [PH] Repas foyer
 
   ✣ [PA] Repas foyer
 
-  ✣ [PH/PA] Carte mobilité inclusion "priorité" (CMI priorité)
-    > fiche de présentation CMI priorité également à disposition
+  ✣ [PH/PA] Carte mobilité inclusion "priorité" (CMI priorité) ; fiche de présentation CMI priorité également à disposition
 
 * [Règlement intérieur FSL](files/departements/eure-et-loir/RI_FSL28_2020_valide_AD_16.12.2019.pdf)
 
