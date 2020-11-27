@@ -2,7 +2,8 @@
 
 Ces prestations sociales comprennent :
 
-* L'aide sociale à domicile pour l'aide-ménagère [RDAS, référence #1]
+* L'aide sociale à domicile pour l'aide-ménagère [RDAS, page 18, référence #1]
+  > aussi nommée : aide sociale à domicile en faveur des personnes âgées
 
 ## Références législatives et réglementaires
 
@@ -10,7 +11,7 @@ Ces prestations sociales comprennent :
 
 ## Définitions et acronymes
 
-RDAS = règlement départemental d'aide sociale
-PA = personnes âgées
-PH = personnes handicapées
-MDA = maison départementale d'autonomie
+* RDAS = règlement départemental d'aide sociale
+* PA = personnes âgées
+* PH = personnes handicapées
+* MDA = maison départementale d'autonomie
