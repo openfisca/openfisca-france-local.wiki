@@ -1,6 +1,6 @@
-Bienvenue sur le wiki d'openfisca-france-local !
+Bienvenue sur le wiki d'[OpenFisca-France-Local](https://github.com/openfisca/openfisca-france-local) !
 
-L'extension [OpenFisca-France-Local](https://github.com/openfisca/openfisca-france-local) comprend les modélisations des prestations sociales de territoires à différentes échelles. 
+L'extension OpenFisca-France-Local comprend les modélisations des prestations sociales de territoires à différentes échelles. 
 
 Cette extension est reliée au modèle national [OpenFisca-France](https://github.com/openfisca/openfisca-france#openfisca-france).
 
@@ -13,7 +13,7 @@ Cette extension est reliée au modèle national [OpenFisca-France](https://githu
 ### Départements
 
 * Côtes-d'Armor
-* [Eure-et-Loir](Eure-et-Loir.md)
+* [Eure-et-Loir](https://github.com/openfisca/openfisca-france-local/wiki/Eure-et-Loir)
 
 ### Métropoles
 
