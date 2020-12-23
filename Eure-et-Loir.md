@@ -38,7 +38,7 @@ Les documents de références employés et pour lesquels nous ne disposons pas d
 
   ✣ Prestation de compensation du handicap à domicile (PCH à domicile)
 
-  ✣ Prestation en compensation du handicap en établissement (PCH en établissement)
+  ✣ Prestation de compensation du handicap en établissement (PCH en établissement)
 
   ✣ [PH] Aide sociale à l'hébergement (ASH) en établissement
 
@@ -84,7 +84,9 @@ Les documents de références employés et pour lesquels nous ne disposons pas d
 ## Définitions et acronymes
 
 
-* RDAS = règlement départemental d'aide sociale
+* CDAPH = commission des droits et de l'autonomie des personnes handicapées
+* MDA = maison départementale d'autonomie
 * PA = personnes âgées
 * PH = personnes handicapées
-* MDA = maison départementale d'autonomie
+* RDAS = règlement départemental d'aide sociale
+
