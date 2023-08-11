@@ -1,52 +1,33 @@
 # Introduction :
 
 Le changelog permet d'identifier facilement les changements apporter par une nouvelle version.
-Les règles édictées ici sont issue de ce qui se fait déjà sur `openfisca-france` et du standard [Common Changelog](https://common-changelog.org/).
+Les règles édictées ici sont issues du standard [Common Changelog](https://common-changelog.org/).
 
 # Description :
 
-## 1 - le header
-`## <version> - <date> ([#<numméro pr>](<url_pr>))`
+## 1 - le header :
+`## <version> - <date>`
 
+## 2 - La notice :
 
-## 2 - La notice (Optionel)
+`_Pour les changements détaillés et les discussions associées, consultez la pull request [#<Numéro de PR>](<URL de la PR>)_`
 
-La notice est optionelle est vient remplir plusieurs fonctions.
+La notice se limite à cette utilisation pour ce dépôt (Common Changelog permet d'autres utilisations que nous avons choisis de ne pas utiliser, cf [#175](https://github.com/openfisca/openfisca-france-local/pull/175))
 
-Il arrive que la release en question necessite une lecture particulière, détaillée à un autre endroit (issues, conversations, poste de blog ou encore un fichier `UPGRADING.md` dont nous n'avons pas encore besoin).
+## 3 - Les changements 
 
-La notice permet de renvoyer le lecteur vers ces informations essentielles.
-
-Elle peut aussi permettre de clarifier une information essentielle, sans faire référence à un document externe.
-
-Vous pouvez voir un exemple pour la version `6.0.0`.
-
-**C'est un paragraphe d'une seule phrase, en _italique_**
-
-C'est la même défition que la [La notice Common Changelog](https://common-changelog.org/#23-notice) 
-
-## 3 - La qualification des changements
+On explicite les changements en **4 catégories** différentes:
 
 ```
-- Évolution du système socio-fiscal. | Amélioration technique. | Correction d'un crash. | Changement mineur.
-- Périodes concernées : toutes. | jusqu'au JJ/MM/AAAA. | à partir du JJ/MM/AAAA.
-- Zones impactées : `chemin/vers/le/fichier/contenant/les/variables/impactées`.
+- Changed - pour les changements apportés à des fonctionnalités existantes.
+- Added - Pour les ajouts de nouvelles fonctionnalités
+- Removed - Pour le retrait de fonctionnalités
+- Fixed - Pour la correction de problèmes
 ```
 
-## 4 - Les changements 
-
-On explicites les changements en **4 catégories** différentes:
-
+On présente les catégories avec un titre Markdown de 3ième niveau, et on liste les modifications. Exemple :
 ```
-- Changé.es - pour les changements apportés à des fonctionnalités existantes.
-- Ajouté.es - Pour les ajouts de nouvelles fonctionnalités
-- Retiré.es - Pour le retrait de fonctionnalités
-- Corrigé.es - Pour la correction de problèmes
-```
-
-On présente les catégorie avec un titre Markdown de 3ième niveau, et on liste les modifications. Exemple :
-```
-### Changées
+### Changed
 
 - Met à jour les valeurs du SMIC avec les valeurs de 2023
 - ...
@@ -54,6 +35,8 @@ On présente les catégorie avec un titre Markdown de 3ième niveau, et on liste
 ```
 
 **Les modifications sont triées** : D'abord les **breaking changes** puis par ordre d'importance.
+
+Une version peut présenter plusieurs catégories de changements.
 
 Ce sont les mêmes règles que celles des ([Change groups de common-changelog](https://common-changelog.org/#24-change-group))
 
